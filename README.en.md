@@ -1,6 +1,6 @@
 # Film by Conversation
 
-[![Film by Conversation: your launch film made just by talking with AI](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Film by Conversation: your launch film made just by talking with AI](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ You have a good business, but no video to show it. **Film by Conversation** is a
 
 ## 📖 User guide
 
-Full guide, without technical terms: **https://linnoff88-dev.github.io/
+Full guide, without technical terms: **https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/
 
 First time? Open [COMECE-AQUI.md](COMECE-AQUI.md).
 

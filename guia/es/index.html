@@ -1,30 +1,31 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Película por conversación — tu película de lanzamiento hecha solo conversando con la IA</title>
 <meta name="description" content="Kit abierto para hacer una película de lanzamiento de unos 30 segundos conversando con una IA, sin programa de edición.">
 <meta property="og:title" content="Tu película de lanzamiento hecha solo conversando con la IA">
 <meta property="og:description" content="Película por conversación: un kit abierto para mostrar tu negocio en unos 30 segundos, sin programa de edición.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --link:#FACC15; --btn:#FACC15; --tint:rgba(250,204,21,.13); --nav:rgba(12,12,16,.78); --bad:#F0918A; --ok:#7CE0C6;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --link:#6C67BD; --btn:#6C67BD; --tint:rgba(250,204,21,.13); --nav:rgba(12,12,16,.78); --bad:#F0918A; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --link:#854d0e; --tint:#FEF9C3; --nav:rgba(246,247,249,.86); --bad:#A83426; --ok:#0E6B55;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --link:#6C67BD; --tint:#6C67BD; --nav:rgba(246,247,249,.86); --bad:#A83426; --ok:#0E6B55;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -55,7 +56,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--tint)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--btn);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:0;font-size:1rem;cursor:pointer;text-decoration:none}
+  .btn{display:inline-block;background:var(--btn);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:0;font-size:1rem;cursor:pointer;text-decoration:none}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1300px){nav .links a.sec{display:none}}
   @media(max-width:560px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px} html{scroll-padding-top:112px} nav .wrap>.sep{display:none} nav .brand{font-size:.88rem} nav .brand .emoji{font-size:1rem} nav .clubpro{margin-left:auto} nav .ARCKHÉ,nav .pro{font-size:.8rem}}
@@ -100,7 +101,7 @@
   .time{display:grid;grid-template-columns:82px minmax(0,1fr);gap:6px 16px;margin:0}
   .time dt{font:800 .95rem Sora;color:var(--amb)} .time dd{margin:0 0 12px;color:var(--mut)}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:22px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--btn);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--btn);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.1rem;margin-bottom:.25em}
   .step p{color:var(--mut);margin:0}
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0;margin:12px 0;max-width:100%}
@@ -133,7 +134,7 @@
     <a class="sec" href="#prova">La prueba</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/filme-de-lancamento" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-filme-de-lancamento" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -150,14 +151,14 @@
         <a class="btn ghost" href="#comecar">Cómo empezar</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" width="1400" height="788" alt="Banner de Película por conversación: un globo de diálogo sale de la computadora y se convierte en una tira de película"></figure>
+    <figure><img src="../assets/../capa/capa.png" width="1400" height="788" alt="Banner de Película por conversación: un globo de diálogo sale de la computadora y se convierte en una tira de película"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">En una frase</span>
   <p>Tienes un buen negocio y ningún video que lo muestre. La <strong>película por conversación</strong> es un kit gratis y abierto para hacer una película de lanzamiento de unos 30 segundos, sin programa de edición, conversando con Claude Code, una IA que crea archivos en tu computadora. Sirve para quien tiene un pequeño negocio, busca trabajo o quiere un ingreso extra y nunca editó un video. Necesitas una computadora, un plan de pago de Claude y fotos del negocio tomadas con el celular; cifras, solo si las tienes. La IA revisa qué falta instalar.</p>
-  <figure><img src="../assets/banner-grade-es.jpg" width="1400" height="788" loading="lazy" alt="Seis pasos: cuenta el problema, muestra lo que es real, revisa las imágenes fijas, corta al ritmo, revisa segundo a segundo y pon tu marca"></figure>
+  <figure><img src="../assets/../capa/capa.png" width="1400" height="788" loading="lazy" alt="Seis pasos: cuenta el problema, muestra lo que es real, revisa las imágenes fijas, corta al ritmo, revisa segundo a segundo y pon tu marca"></figure>
 </div></section>
 
 <section id="filme" class="alt"><div class="wrap">
@@ -242,7 +243,7 @@
   <span class="chip">Cómo empezar</span>
   <h2>Cómo empezar</h2>
   <p class="sub">La IA lee el kit, te explica el proceso y pide tu aprobación antes de cambiar cualquier cosa.</p>
-  <div class="step"><div class="b">1</div><div><h3>Abre la carpeta del kit en Claude</h3><p>En Windows o Mac, <a href="https://code.claude.com/docs/es/desktop-quickstart" target="_blank" rel="noopener">instala la app Claude</a>, inicia sesión y suscríbete al plan antes de abrir la pestaña Code. Descarga el kit desde <a href="https://github.com/linnoff88-dev/filme-de-lancamento" target="_blank" rel="noopener">GitHub</a> con el botón Code y luego Download ZIP, y descomprímelo. En la app, abre la pestaña Code, elige Local y usa Open folder… para seleccionar la carpeta donde aparece el archivo COMECE-AQUI.md. No necesitas la terminal. Esta es la forma oficial, pero aún no se ha probado con el kit. En Linux, donde se probó el kit, la guía completa explica cómo abrirlo.</p></div></div>
+  <div class="step"><div class="b">1</div><div><h3>Abre la carpeta del kit en Claude</h3><p>En Windows o Mac, <a href="https://code.claude.com/docs/es/desktop-quickstart" target="_blank" rel="noopener">instala la app Claude</a>, inicia sesión y suscríbete al plan antes de abrir la pestaña Code. Descarga el kit desde <a href="https://github.com/linnoff88-dev/arckhe-filme-de-lancamento" target="_blank" rel="noopener">GitHub</a> con el botón Code y luego Download ZIP, y descomprímelo. En la app, abre la pestaña Code, elige Local y usa Open folder… para seleccionar la carpeta donde aparece el archivo COMECE-AQUI.md. No necesitas la terminal. Esta es la forma oficial, pero aún no se ha probado con el kit. En Linux, donde se probó el kit, la guía completa explica cómo abrirlo.</p></div></div>
   <div class="step"><div class="b">2</div><div><h3>Pega el pedido</h3><p>Así la IA conocerá el kit y te preguntará sobre tu negocio. Para enviar fotos y el logo, arrastra los archivos a la conversación o dile dónde están y pídele a la IA que los organice. Las instrucciones del kit están en portugués, y la IA puede explicártelas en español.</p></div></div>
   <div class="step"><div class="b">3</div><div><h3>Di que sí a lo que te parezca bien</h3><p>La IA te guía paso a paso. Para continuar, solo tienes que pedirle: “sigue el archivo prompts/P1”, y así sucesivamente, sin abrir ningún archivo. Apruebas la historia, las imágenes y cada cambio.</p></div></div>
   <pre class="cola" id="pedido">Lee el COMECE-AQUI.md y la carpeta prompts/ de este proyecto. Después explícame en lenguaje sencillo cómo haremos una película de lanzamiento de unos 30 segundos para mi negocio. Revisa qué falta instalar usando la sección de instalación técnica del README y pídeme aprobación antes de instalarlo. Hazme una pregunta a la vez sobre el negocio, el problema que resuelve y las fotos, pantallas y cifras reales que tengo. No cambies ningún archivo antes de que te dé el sí. No publiques ni envíes nada. Conversa conmigo en español.</pre>
@@ -291,7 +292,7 @@ npx hyperframes@0.8.77 render . -o renders/filme.mp4 --fps 30</pre>
   <div class="wrap">
     <div class="pill">HTML + GSAP</div><div class="pill">HyperFrames 0.8.77</div><div class="pill">Claude Code</div>
     <p style="margin-top:18px">Película por conversación · kit abierto ·
-      <a href="https://github.com/linnoff88-dev/filme-de-lancamento">linnoff88-dev/filme-de-lancamento</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-filme-de-lancamento">linnoff88-dev/filme-de-lancamento</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

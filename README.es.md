@@ -1,6 +1,6 @@
 # Película por conversación
 
-[![Película por conversación: tu película de lanzamiento hecha solo conversando con la IA](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Película por conversación: tu película de lanzamiento hecha solo conversando con la IA](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ Tienes un buen negocio y ningún video que lo muestre. **Película por conversac
 
 ## 📖 Guía de uso
 
-Guía completa, sin términos técnicos: **https://linnoff88-dev.github.io/
+Guía completa, sin términos técnicos: **https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/
 
 ¿Es tu primera vez? Abre [COMECE-AQUI.md](COMECE-AQUI.md).
 
