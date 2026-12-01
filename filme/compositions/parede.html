@@ -8,7 +8,35 @@
     #p-num { position: absolute; left: 96px; top: 372px; height: 336px; display: flex; align-items: center; gap: 44px; color: #0c0c10; }
     #p-num b { font-size: 236px; font-weight: 800; letter-spacing: -0.05em; line-height: 1; }
     #p-num span { font-size: 78px; line-height: 1.08; font-weight: 800; letter-spacing: -0.02em; }
-  </style>
+  
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
+</style>
   <div id="root" data-composition-id="parede" data-width="1920" data-height="1080">
     <div id="p-grade">
       <img id="g1" src="assets/banners/videos-ia.webp" alt="" /><img id="g2" src="assets/banners/jarvis.webp" alt="" /><img id="g3" src="assets/banners/execucao-longa.webp" alt="" /><img id="g4" src="assets/banners/skills.webp" alt="" />
