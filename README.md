@@ -1,6 +1,6 @@
 # Filme por conversa
 
-[![Filme por conversa: seu filme de lançamento feito só conversando com a IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/guia/)
+[![Filme por conversa: seu filme de lançamento feito só conversando com a IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -128,4 +128,4 @@ Código e textos deste kit: [MIT](LICENSE). A trilha do exemplo é só para uso 
 
 ---
 
-Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-filme-de-lancamento).
+Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/guia/index.html).
