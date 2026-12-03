@@ -121,7 +121,7 @@ Each scene is an HTML page in `filme/compositions/`, animated with GSAP. `filme/
 ### The sample’s numbers
 
 - Soundtrack: 117.2 BPM, one beat every 0.512 s, measured by `ferramentas/mapa_batidas.py`. The turning points fall at 8.896 s and 17.088 s.
-- Search on [ARCKHÉ AI/cursos](https://www.ARCKHÉ AI/cursos/), on 18/11/2026: "criar vídeo com IA" returned 0 courses; "vídeo" returned 53. The catalog had 385 course listings.
+- Search on [ARCKHÉ AI/cursos](https://linnoff88-dev.github.io/arckhe-ai/), on 18/11/2026: "criar vídeo com IA" returned 0 courses; "vídeo" returned 53. The catalog had 385 course listings.
 - Reviewing the still frames caught two errors: the first frame had half the screen empty, and the results were in a different order from the website.
 
 ## License
@@ -130,4 +130,4 @@ The kit’s code and text: [MIT](LICENSE). The sample soundtrack is for non-comm
 
 ---
 
-Made by [ARCKHÉ AI](https://ARCKHÉ AI).
+Made by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).

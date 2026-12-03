@@ -121,7 +121,7 @@ Cada escena es una página HTML en `filme/compositions/`, animada con GSAP. `fil
 ### Las cifras del ejemplo
 
 - Música: 117,2 BPM, un ritmo cada 0,512 s, medido por `ferramentas/mapa_batidas.py`. Los cambios ocurren a los 8,896 s y 17,088 s.
-- Búsqueda en [ARCKHÉ AI/cursos](https://www.ARCKHÉ AI/cursos/), el 18/11/2026: "criar vídeo com IA" dio 0 cursos; "vídeo" dio 53. El catálogo tenía 385 fichas de cursos.
+- Búsqueda en [ARCKHÉ AI/cursos](https://linnoff88-dev.github.io/arckhe-ai/), el 18/11/2026: "criar vídeo com IA" dio 0 cursos; "vídeo" dio 53. El catálogo tenía 385 fichas de cursos.
 - La revisión de los cuadros fijos detectó dos errores: el primer cuadro tenía la mitad de la pantalla vacía y los resultados aparecían en un orden distinto al del sitio.
 
 ## Licencia
@@ -130,4 +130,4 @@ El código y los textos de este kit: [MIT](LICENSE). La música del ejemplo es s
 
 ---
 
-Hecho por [ARCKHÉ AI](https://ARCKHÉ AI).
+Hecho por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
