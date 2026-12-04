@@ -48,7 +48,7 @@ Depois, basta pedir `siga o arquivo prompts/P1`, e assim por diante. Você não 
 
 ## O filme de exemplo
 
-O exemplo fala do próprio ARCKHÉ AI: [`guia/assets/filme-arckhe.mp4`](guia/assets/filme-arckhe.mp4). São 28,9 s em 1920x1080, a 30 quadros por segundo, com 7 cenas, música e efeitos.
+O exemplo fala do próprio ARCKHÉ AI: [`https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/guia/`](https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/guia/). São 28,9 s em 1920x1080, a 30 quadros por segundo, com 7 cenas, música e efeitos.
 
 ---
 
@@ -119,7 +119,7 @@ Cada cena é uma página HTML em `filme/compositions/`, animada com GSAP. O `fil
 ### Os números do exemplo
 
 - Trilha: 117,2 BPM, uma batida a cada 0,512 s, medida por `ferramentas/mapa_batidas.py`. As viradas caem em 8,896 s e 17,088 s.
-- Busca em [https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/cursos](https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/cursos/), em 18/11/2026: "criar vídeo com IA" deu 0 cursos; "vídeo" deu 53. O catálogo tinha 385 fichas de curso.
+- Busca em [https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/cursos](https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/), em 18/11/2026: "criar vídeo com IA" deu 0 cursos; "vídeo" deu 53. O catálogo tinha 385 fichas de curso.
 - A revisão por quadros parados pegou dois erros: o primeiro quadro com metade da tela vazia e os resultados em ordem diferente da do site.
 
 ## Licença

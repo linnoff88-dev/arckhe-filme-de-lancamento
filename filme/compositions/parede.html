@@ -1,59 +1,38 @@
-<template>
-  <style>
-    @font-face { font-family: "Sora"; src: url("assets/fonts/Sora.ttf"); font-weight: 100 800; }
-    #root { position: absolute; inset: 0; overflow: hidden; background: #0a0a14; font-family: "Sora", sans-serif; }
-    #p-grade { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; display: grid; grid-template-columns: repeat(4, 480px); grid-template-rows: repeat(4, 270px); transform-origin: 600px 405px; }
-    #p-grade img { width: 480px; height: 270px; object-fit: cover; display: block; }
-    #p-faixa { position: absolute; left: 0; top: 372px; width: 1920px; height: 336px; background: #6c67bd; transform-origin: 0 50%; }
-    #p-num { position: absolute; left: 96px; top: 372px; height: 336px; display: flex; align-items: center; gap: 44px; color: #0a0a14; }
-    #p-num b { font-size: 236px; font-weight: 800; letter-spacing: -0.05em; line-height: 1; }
-    #p-num span { font-size: 78px; line-height: 1.08; font-weight: 800; letter-spacing: -0.02em; }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
-  <div id="root" data-composition-id="parede" data-width="1920" data-height="1080">
-    <div id="p-grade">
-      <img id="g1" src="assets/banners/videos-ia.webp" alt="" /><img id="g2" src="assets/banners/jarvis.webp" alt="" /><img id="g3" src="assets/banners/execucao-longa.webp" alt="" /><img id="g4" src="assets/banners/skills.webp" alt="" />
-      <img id="g5" src="assets/banners/mods.webp" alt="" /><img id="g6" src="assets/banners/shorts-virais.webp" alt="" /><img id="g7" src="assets/banners/ia-na-pratica.webp" alt="" /><img id="g8" src="assets/banners/codex-claude.webp" alt="" />
-      <img id="g9" src="assets/banners/negocios-com-ia.webp" alt="" /><img id="g10" src="assets/banners/do-chat-ao-agente.webp" alt="" /><img id="g11" src="assets/banners/criando-seu-jarvis.webp" alt="" /><img id="g12" src="assets/banners/lance-sua-startup.webp" alt="" />
-      <img id="g13" src="assets/banners/ia-cultivada.webp" alt="" /><img id="g14" src="assets/banners/ARCKHÉseo.webp" alt="" /><img id="g15" src="assets/banners/gestao-agentes-2027.webp" alt="" /><img id="g16" src="assets/banners/consultoria-ia.webp" alt="" />
-    </div>
-    <div id="p-faixa"></div>
-    <div id="p-num"><b>385</b><span>cursos no<br />catálogo público</span></div>
-  </div>
-  <script>
-    const tl = gsap.timeline({ paused: true });
+<script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><template> <style>@font-face{font-family:Sora;src:url("assets/fonts/Sora.ttf");font-weight:100 800}#root{position:absolute;inset:0;overflow:hidden;background:#0a0a14;font-family:Sora,sans-serif}#p-grade{position:absolute;left:0;top:0;width:1920px;height:1080px;display:grid;grid-template-columns:repeat(4,480px);grid-template-rows:repeat(4,270px);transform-origin:600px 405px}#p-grade img{width:480px;height:270px;object-fit:cover;display:block}#p-faixa{position:absolute;left:0;top:372px;width:1920px;height:336px;background:#6c67bd;transform-origin:0 50%}#p-num{position:absolute;left:96px;top:372px;height:336px;display:flex;align-items:center;gap:44px;color:#0a0a14}#p-num b{font-size:236px;font-weight:800;letter-spacing:-.05em;line-height:1}#p-num span{font-size:78px;line-height:1.08;font-weight:800;letter-spacing:-.02em}@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> <div id="root" data-composition-id="parede" data-width="1920" data-height="1080"> <div id="p-grade"> <img id="g1" src="https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/filme/compositions/" alt=""><img id="g2" src="https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/filme/compositions/" alt=""><img id="g3" src="https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/filme/compositions/" alt=""><img id="g4" src="https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/filme/compositions/" alt=""> <img id="g5" src="https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/filme/compositions/" alt=""><img id="g6" src="https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/filme/compositions/" alt=""><img id="g7" src="https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/filme/compositions/" alt=""><img id="g8" src="https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/filme/compositions/" alt=""> <img id="g9" src="https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/filme/compositions/" alt=""><img id="g10" src="https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/filme/compositions/" alt=""><img id="g11" src="https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/filme/compositions/" alt=""><img id="g12" src="https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/filme/compositions/" alt=""> <img id="g13" src="https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/filme/compositions/" alt=""><img id="g14" src="https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/filme/compositions/" alt=""><img id="g15" src="https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/filme/compositions/" alt=""><img id="g16" src="https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/filme/compositions/" alt=""> </div> <div id="p-faixa"></div> <div id="p-num"><b>385</b><span>cursos no<br>catálogo público</span></div> </div> <script> const tl = gsap.timeline({ paused: true });
     const ordem = [6, 7, 11, 10, 2, 3, 8, 12, 5, 1, 15, 14, 9, 4, 16, 13];
     ordem.forEach((n, i) => tl.fromTo("#g" + n, { opacity: 0, scale: 1.12 }, { opacity: 1, scale: 1, duration: 0.14, ease: "power2.out" }, i === 0 ? 0 : 0.256 + i * 0.128));
     tl.fromTo("#p-grade", { scale: 3.6 }, { scale: 1, duration: 2.56, ease: "power3.inOut" }, 0);
     tl.fromTo("#p-faixa", { scaleX: 0 }, { scaleX: 1, duration: 0.26, ease: "power4.out" }, 3.584);
     tl.fromTo("#p-num", { opacity: 0, x: -50 }, { opacity: 1, x: 0, duration: 0.2, ease: "power3.out" }, 3.65);
-    window.__timelines["parede"] = tl;
-  </script>
-</template>
+    window.__timelines["parede"] = tl; </script> </template> 

@@ -1,6 +1,6 @@
 # Film by Conversation
 
-[![Film by Conversation: your launch film made just by talking with AI](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/
+[![Film by Conversation: your launch film made just by talking with AI](https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/guia/)](https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -50,7 +50,7 @@ After that, just ask `follow the file prompts/P1`, and so on. You don’t need t
 
 ## The sample film
 
-The sample is about ARCKHÉ AI itself: [`guia/assets/filme-ARCKHÉ.mp4`](guia/assets/filme-ARCKHÉ.mp4). It’s 28.9 s long, at 1920x1080 and 30 frames per second, with 7 scenes, music, and sound effects.
+The sample is about ARCKHÉ AI itself: [`https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/guia/`](https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/guia/). It’s 28.9 s long, at 1920x1080 and 30 frames per second, with 7 scenes, music, and sound effects.
 
 ---
 

@@ -1,60 +1,39 @@
-<template>
-  <style>
-    @font-face { font-family: "Sora"; src: url("assets/fonts/Sora.ttf"); font-weight: 100 800; }
-    #root { position: absolute; inset: 0; overflow: hidden; background: #6c67bd; font-family: "Sora", sans-serif; color: #0a0a14; }
-    #pilha-titulo { position: absolute; left: 96px; top: 150px; width: 860px; font-size: 118px; line-height: 1.04; font-weight: 800; letter-spacing: -0.035em; }
-    #pilha-rotulo { position: absolute; left: 96px; top: 800px; font-size: 40px; font-weight: 700; }
-    .pc { position: absolute; width: 760px; height: 196px; background: #0a0a14; color: #e8e6e0; border-radius: 14px; display: flex; align-items: center; gap: 28px; padding: 22px; }
-    .pc i { flex: 0 0 240px; height: 152px; border-radius: 8px; background: #26263a; position: relative; display: block; }
-    .pc i::after { content: ""; position: absolute; left: 102px; top: 50px; border-left: 46px solid #6c67bd; border-top: 27px solid transparent; border-bottom: 27px solid transparent; }
-    .pc b { font-size: 36px; line-height: 1.16; font-weight: 700; }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
-  <div id="root" data-composition-id="pilha" data-width="1920" data-height="1080">
-    <h1 id="pilha-titulo">Mais um vídeo de IA salvo para ver depois.</h1>
-    <p id="pilha-rotulo">E mais um. E mais um.</p>
-    <div class="pc" id="pc1" style="left:1060px;top:800px"><i></i><b>Agente de IA do zero</b></div>
-    <div class="pc" id="pc2" style="left:1040px;top:660px"><i></i><b>Como automatizar tudo</b></div>
-    <div class="pc" id="pc3" style="left:1075px;top:520px"><i></i><b>O prompt que faltava</b></div>
-    <div class="pc" id="pc4" style="left:1035px;top:380px"><i></i><b>Vídeo com IA em casa</b></div>
-    <div class="pc" id="pc5" style="left:1070px;top:240px"><i></i><b>Claude Code na prática</b></div>
-    <div class="pc" id="pc6" style="left:1045px;top:100px"><i></i><b>Ver com calma depois</b></div>
-  </div>
-  <script>
-    const tl = gsap.timeline({ paused: true });
+<script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><template> <style>@font-face{font-family:Sora;src:url("assets/fonts/Sora.ttf");font-weight:100 800}#root{position:absolute;inset:0;overflow:hidden;background:#6c67bd;font-family:Sora,sans-serif;color:#0a0a14}#pilha-titulo{position:absolute;left:96px;top:150px;width:860px;font-size:118px;line-height:1.04;font-weight:800;letter-spacing:-.035em}#pilha-rotulo{position:absolute;left:96px;top:800px;font-size:40px;font-weight:700}.pc{position:absolute;width:760px;height:196px;background:#0a0a14;color:#e8e6e0;border-radius:14px;display:flex;align-items:center;gap:28px;padding:22px}.pc i{flex:0 0 240px;height:152px;border-radius:8px;background:#26263a;position:relative;display:block}.pc i::after{content:"";position:absolute;left:102px;top:50px;border-left:46px solid #6c67bd;border-top:27px solid transparent;border-bottom:27px solid transparent}.pc b{font-size:36px;line-height:1.16;font-weight:700}@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> <div id="root" data-composition-id="pilha" data-width="1920" data-height="1080"> <h1 id="pilha-titulo">Mais um vídeo de IA salvo para ver depois.</h1> <p id="pilha-rotulo">E mais um. E mais um.</p> <div class="pc" id="pc1" style="left:1060px;top:800px"><i></i><b>Agente de IA do zero</b></div> <div class="pc" id="pc2" style="left:1040px;top:660px"><i></i><b>Como automatizar tudo</b></div> <div class="pc" id="pc3" style="left:1075px;top:520px"><i></i><b>O prompt que faltava</b></div> <div class="pc" id="pc4" style="left:1035px;top:380px"><i></i><b>Vídeo com IA em casa</b></div> <div class="pc" id="pc5" style="left:1070px;top:240px"><i></i><b>Claude Code na prática</b></div> <div class="pc" id="pc6" style="left:1045px;top:100px"><i></i><b>Ver com calma depois</b></div> </div> <script> const tl = gsap.timeline({ paused: true });
     tl.fromTo("#pilha-rotulo", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 2.24);
     ["#pc1", "#pc2", "#pc3", "#pc4", "#pc5", "#pc6"].forEach((id, i) => {
       const giro = [-2, 1.5, -1, 2, -1.5, 1][i];
       if (i === 0) { tl.set(id, { rotation: giro }, 0); return; }
       tl.fromTo(id, { y: -1200, rotation: giro * 5 }, { y: 0, rotation: giro, duration: 0.3, ease: "power3.in" }, 0.404 + (i - 1) * 0.512);
     });
-    window.__timelines["pilha"] = tl;
-  </script>
-</template>
+    window.__timelines["pilha"] = tl; </script> </template> 
