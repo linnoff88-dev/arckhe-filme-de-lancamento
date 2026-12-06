@@ -50,7 +50,7 @@ Después, solo tienes que pedir `sigue el archivo prompts/P1`, y así sucesivame
 
 ## La película de ejemplo
 
-El ejemplo habla del propio ARCKHÉ AI: [`https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/guia/`](https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/guia/). Dura 28,9 s, está en 1920x1080, a 30 cuadros por segundo, y tiene 7 escenas, música y efectos.
+El ejemplo habla del propio ARCKHÉ AI: [`https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/guia/](https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/guia/). Dura 28,9 s, está en 1920x1080, a 30 cuadros por segundo, y tiene 7 escenas, música y efectos.
 
 ---
 

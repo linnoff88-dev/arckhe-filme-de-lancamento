@@ -50,7 +50,7 @@ After that, just ask `follow the file prompts/P1`, and so on. You don’t need t
 
 ## The sample film
 
-The sample is about ARCKHÉ AI itself: [`https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/guia/`](https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/guia/). It’s 28.9 s long, at 1920x1080 and 30 frames per second, with 7 scenes, music, and sound effects.
+The sample is about ARCKHÉ AI itself: [`https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/guia/](https://linnoff88-dev.github.io/arckhe-filme-de-lancamento/guia/). It’s 28.9 s long, at 1920x1080 and 30 frames per second, with 7 scenes, music, and sound effects.
 
 ---
 
